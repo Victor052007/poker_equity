@@ -1,0 +1,19 @@
+# build
+equity
+run_tests
+*.o
+*.dSYM/
+
+# python
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# data: large generated files stay local
+data/*.csv
+data/*.db
+!data/.gitkeep
+
+# os / editors
+.DS_Store
+.vscode/
